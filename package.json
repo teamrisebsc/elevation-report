@@ -1,0 +1,15 @@
+{
+  "name": "elevation-report",
+  "version": "1.0.0",
+  "description": "Team Elevation (Dwight Dillon & Kander McInnis) BSCpro report -- recruit/licensing roster, activity, closing ratio, and GX leaderboard.",
+  "main": "elevation_report_data.js",
+  "scripts": {
+    "scrape": "node elevation_report_data.js",
+    "build": "node build_elevation_report_html.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "playwright": "^1.60.0",
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,6 @@
+.env
+node_modules/
+data/*.json
+data/*.html
+data/*.xlsx
+data/*.png
